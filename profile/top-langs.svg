@@ -124,7 +124,7 @@
           data-testid="lang-progress"
           x="0"
           y="0"
-          width="190.33"
+          width="190.37"
           height="8"
           fill="#0DC09D"
         />
@@ -132,9 +132,9 @@
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="190.33"
+          x="190.37"
           y="0"
-          width="27.14"
+          width="27.12"
           height="8"
           fill="#3572A5"
         />
@@ -142,7 +142,7 @@
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="217.47000000000003"
+          x="217.49"
           y="0"
           width="17.509999999999998"
           height="8"
@@ -152,7 +152,7 @@
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="224.98000000000002"
+          x="225"
           y="0"
           width="15.39"
           height="8"
@@ -162,7 +162,7 @@
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="230.37"
+          x="230.39"
           y="0"
           width="14.440000000000001"
           height="8"
@@ -172,7 +172,7 @@
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="234.81"
+          x="234.82999999999998"
           y="0"
           width="14.129999999999999"
           height="8"
@@ -182,9 +182,9 @@
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="238.94"
+          x="238.95999999999998"
           y="0"
-          width="13.09"
+          width="13.08"
           height="8"
           fill="#ff5a03"
         />
@@ -192,7 +192,7 @@
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="242.03"
+          x="242.04"
           y="0"
           width="11.41"
           height="8"
@@ -202,9 +202,9 @@
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="243.44"
+          x="243.45"
           y="0"
-          width="11.23"
+          width="11.22"
           height="8"
           fill="#89e051"
         />
@@ -325,14 +325,14 @@
     <g class="stagger" style="animation-delay: 450ms">
       <circle cx="5" cy="6" r="5" fill="#0DC09D" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        Nextflow 76.13%
+        Nextflow 76.15%
       </text>
     </g>
   </g><g transform="translate(0, 25)">
     <g class="stagger" style="animation-delay: 600ms">
       <circle cx="5" cy="6" r="5" fill="#3572A5" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        Python 10.86%
+        Python 10.85%
       </text>
     </g>
   </g><g transform="translate(0, 50)">

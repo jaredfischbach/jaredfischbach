@@ -507,7 +507,7 @@
           data-testid="lang-progress"
           x="0"
           y="0"
-          width="190.54"
+          width="190.57"
           height="8"
           fill="#0DC09D"
         />
@@ -515,9 +515,9 @@
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="190.54"
+          x="190.57"
           y="0"
-          width="27.06"
+          width="27.04"
           height="8"
           fill="#3572A5"
         />
@@ -525,7 +525,7 @@
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="217.6"
+          x="217.60999999999999"
           y="0"
           width="17.48"
           height="8"
@@ -535,7 +535,7 @@
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="225.07999999999998"
+          x="225.08999999999997"
           y="0"
           width="15.370000000000001"
           height="8"
@@ -545,7 +545,7 @@
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="230.45"
+          x="230.45999999999998"
           y="0"
           width="14.43"
           height="8"
@@ -555,7 +555,7 @@
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="234.88"
+          x="234.89"
           y="0"
           width="14.11"
           height="8"
@@ -565,7 +565,7 @@
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="238.99"
+          x="239"
           y="0"
           width="13.07"
           height="8"
@@ -575,9 +575,9 @@
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="242.06"
+          x="242.07"
           y="0"
-          width="11.41"
+          width="11.4"
           height="8"
           fill="#3178c6"
         />
@@ -708,7 +708,7 @@
     <g class="stagger" style="animation-delay: 450ms">
       <circle cx="5" cy="6" r="5" fill="#0DC09D" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        Nextflow 76.22%
+        Nextflow 76.23%
       </text>
     </g>
   </g><g transform="translate(0, 25)">
@@ -743,7 +743,7 @@
     <g class="stagger" style="animation-delay: 1200ms">
       <circle cx="5" cy="6" r="5" fill="#fcb32c" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        MDX 1.65%
+        MDX 1.64%
       </text>
     </g>
   </g><g transform="translate(0, 150)">
